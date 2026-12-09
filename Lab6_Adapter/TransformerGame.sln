@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TransformerGame.App", "TransformerGame.App\TransformerGame.App.csproj", "{6EDC41AB-4730-4F44-9DD8-8FA6F1C562DA}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "TransformerGame.Library", "TransformerGame.Library\TransformerGame.Library.csproj", "{765ED8AA-CB7B-430F-8302-BF8D95A8F2A5}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6EDC41AB-4730-4F44-9DD8-8FA6F1C562DA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EDC41AB-4730-4F44-9DD8-8FA6F1C562DA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EDC41AB-4730-4F44-9DD8-8FA6F1C562DA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EDC41AB-4730-4F44-9DD8-8FA6F1C562DA}.Release|Any CPU.Build.0 = Release|Any CPU
+		{765ED8AA-CB7B-430F-8302-BF8D95A8F2A5}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{765ED8AA-CB7B-430F-8302-BF8D95A8F2A5}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{765ED8AA-CB7B-430F-8302-BF8D95A8F2A5}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{765ED8AA-CB7B-430F-8302-BF8D95A8F2A5}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
