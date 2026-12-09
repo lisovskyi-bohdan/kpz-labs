@@ -11,3 +11,4 @@
 | Лаб 2 | Фабричний метод | `Lab2_FactoryMethod` |
 | Лаб 3 | Singleton (Одинак) | `Lab3_Singleton` |
 | Лаб 4 | Будівельник (Builder) | `Lab4_Builder` |
+| Лаб 5 | Прототип (Prototype) + Будівельник | `Lab5_Prototype` |

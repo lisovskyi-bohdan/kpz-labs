@@ -1,0 +1,28 @@
+
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LaptopStore.App", "LaptopStore.App\LaptopStore.App.csproj", "{519AFC9E-79E4-49F4-BCDF-DBFC5565A420}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "LaptopStore.Library", "LaptopStore.Library\LaptopStore.Library.csproj", "{8D875224-94B7-4A1C-B4D8-39E585E83986}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{519AFC9E-79E4-49F4-BCDF-DBFC5565A420}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{519AFC9E-79E4-49F4-BCDF-DBFC5565A420}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{519AFC9E-79E4-49F4-BCDF-DBFC5565A420}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{519AFC9E-79E4-49F4-BCDF-DBFC5565A420}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8D875224-94B7-4A1C-B4D8-39E585E83986}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8D875224-94B7-4A1C-B4D8-39E585E83986}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8D875224-94B7-4A1C-B4D8-39E585E83986}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8D875224-94B7-4A1C-B4D8-39E585E83986}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+EndGlobal
