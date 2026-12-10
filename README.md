@@ -13,3 +13,4 @@
 | Лаб 4 | Будівельник (Builder) | `Lab4_Builder` |
 | Лаб 5 | Прототип (Prototype) + Будівельник | `Lab5_Prototype` |
 | Лаб 6 | Адаптер (Adapter) | `Lab6_Adapter` |
+| Лаб 7 | Легковаговик (Flyweight) | `Lab7_Flyweight` |
