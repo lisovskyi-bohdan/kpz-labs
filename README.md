@@ -15,3 +15,4 @@
 | Лаб 6 | Адаптер (Adapter) | `Lab6_Adapter` |
 | Лаб 7 | Легковаговик (Flyweight) | `Lab7_Flyweight` |
 | Лаб 8 | Декоратор (Decorator) | `Lab8_Decorator` |
+| Лаб 9 | Замісник (Proxy) | `Lab9_Proxy` |
